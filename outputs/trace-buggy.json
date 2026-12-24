@@ -1,0 +1,222 @@
+{
+  "mode": "buggy",
+  "totals": {
+    "chat_calls": 11,
+    "tool_calls": 12,
+    "tool_errors": 3,
+    "input_tokens": 11565,
+    "output_tokens": 102,
+    "seconds": 1.94,
+    "spans": 24,
+    "answer": "No new chats. L1 has 16 wants, 0 chats: fix the want-to-chat step."
+  },
+  "spans": [
+    {
+      "depth": 0,
+      "name": "invoke_agent ShopOps Agent",
+      "op": "gen_ai.invoke_agent",
+      "seconds": 0,
+      "attrs": {}
+    },
+    {
+      "depth": 1,
+      "name": "chat simulated-ops-model",
+      "op": "gen_ai.chat",
+      "seconds": 0.12,
+      "attrs": {
+        "in": 1049,
+        "out": 14
+      }
+    },
+    {
+      "depth": 1,
+      "name": "execute_tool fetch_listing_detail",
+      "op": "gen_ai.execute_tool",
+      "seconds": 0.05,
+      "attrs": {}
+    },
+    {
+      "depth": 1,
+      "name": "chat simulated-ops-model",
+      "op": "gen_ai.chat",
+      "seconds": 0.12,
+      "attrs": {
+        "in": 1052,
+        "out": 8
+      }
+    },
+    {
+      "depth": 1,
+      "name": "execute_tool fetch_listing_detail",
+      "op": "gen_ai.execute_tool",
+      "seconds": 0.05,
+      "attrs": {}
+    },
+    {
+      "depth": 1,
+      "name": "chat simulated-ops-model",
+      "op": "gen_ai.chat",
+      "seconds": 0.12,
+      "attrs": {
+        "in": 1052,
+        "out": 8
+      }
+    },
+    {
+      "depth": 1,
+      "name": "execute_tool fetch_listing_detail",
+      "op": "gen_ai.execute_tool",
+      "seconds": 0.05,
+      "attrs": {}
+    },
+    {
+      "depth": 1,
+      "name": "chat simulated-ops-model",
+      "op": "gen_ai.chat",
+      "seconds": 0.12,
+      "attrs": {
+        "in": 1052,
+        "out": 8
+      }
+    },
+    {
+      "depth": 1,
+      "name": "execute_tool fetch_listing_detail",
+      "op": "gen_ai.execute_tool",
+      "seconds": 0.05,
+      "attrs": {}
+    },
+    {
+      "depth": 1,
+      "name": "chat simulated-ops-model",
+      "op": "gen_ai.chat",
+      "seconds": 0.12,
+      "attrs": {
+        "in": 1052,
+        "out": 8
+      }
+    },
+    {
+      "depth": 1,
+      "name": "execute_tool fetch_listing_detail",
+      "op": "gen_ai.execute_tool",
+      "seconds": 0.05,
+      "attrs": {}
+    },
+    {
+      "depth": 1,
+      "name": "chat simulated-ops-model",
+      "op": "gen_ai.chat",
+      "seconds": 0.12,
+      "attrs": {
+        "in": 1052,
+        "out": 8
+      }
+    },
+    {
+      "depth": 1,
+      "name": "execute_tool fetch_listing_detail",
+      "op": "gen_ai.execute_tool",
+      "seconds": 0.05,
+      "attrs": {}
+    },
+    {
+      "depth": 1,
+      "name": "chat simulated-ops-model",
+      "op": "gen_ai.chat",
+      "seconds": 0.12,
+      "attrs": {
+        "in": 1052,
+        "out": 8
+      }
+    },
+    {
+      "depth": 1,
+      "name": "execute_tool fetch_listing_detail",
+      "op": "gen_ai.execute_tool",
+      "seconds": 0.05,
+      "attrs": {}
+    },
+    {
+      "depth": 1,
+      "name": "chat simulated-ops-model",
+      "op": "gen_ai.chat",
+      "seconds": 0.12,
+      "attrs": {
+        "in": 1052,
+        "out": 8
+      }
+    },
+    {
+      "depth": 1,
+      "name": "execute_tool fetch_listing_detail",
+      "op": "gen_ai.execute_tool",
+      "seconds": 0.05,
+      "attrs": {}
+    },
+    {
+      "depth": 1,
+      "name": "chat simulated-ops-model",
+      "op": "gen_ai.chat",
+      "seconds": 0.12,
+      "attrs": {
+        "in": 1052,
+        "out": 8
+      }
+    },
+    {
+      "depth": 1,
+      "name": "execute_tool fetch_listing_detail",
+      "op": "gen_ai.execute_tool",
+      "seconds": 0.05,
+      "attrs": {}
+    },
+    {
+      "depth": 1,
+      "name": "chat simulated-ops-model",
+      "op": "gen_ai.chat",
+      "seconds": 0.12,
+      "attrs": {
+        "in": 1052,
+        "out": 8
+      }
+    },
+    {
+      "depth": 1,
+      "name": "execute_tool competitor_scan",
+      "op": "gen_ai.execute_tool",
+      "seconds": 0.05,
+      "attrs": {
+        "error": "rate_limited: verification required, stop retrying"
+      }
+    },
+    {
+      "depth": 1,
+      "name": "execute_tool competitor_scan",
+      "op": "gen_ai.execute_tool",
+      "seconds": 0.05,
+      "attrs": {
+        "error": "rate_limited: verification required, stop retrying"
+      }
+    },
+    {
+      "depth": 1,
+      "name": "execute_tool competitor_scan",
+      "op": "gen_ai.execute_tool",
+      "seconds": 0.05,
+      "attrs": {
+        "error": "rate_limited: verification required, stop retrying"
+      }
+    },
+    {
+      "depth": 1,
+      "name": "chat simulated-ops-model",
+      "op": "gen_ai.chat",
+      "seconds": 0.12,
+      "attrs": {
+        "in": 1048,
+        "out": 16
+      }
+    }
+  ]
+}
